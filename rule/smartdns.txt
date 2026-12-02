@@ -1,5 +1,5 @@
 # ADFS AdBlock smartdns
-# Last Modified: 2026-12-01 22:28:14
+# Last Modified: 2026-12-02 21:34:47
 # Homepage: https://github.com/fordes123/ad-filters-subscriber/
 address /1500020991.vodplayer.wxamedia.com/#
 address /1500022744.vodplayer.wxamedia.com/#
@@ -658,7 +658,6 @@ address /p2pupdate.gamedl.qq.com/#
 address /p2pupgrade.gamedl.qq.com/#
 address /p3-be-pack-sign.pglstatp-toutiao.com/#
 address /p3-lm.adkwai.com/#
-address /p3-tt.byteimg.com/#
 address /p4-be-pack-sign.pglstatp-toutiao.com/#
 address /p5-be-pack-sign.pglstatp-toutiao.com/#
 address /p6-be-pack-sign.pglstatp-toutiao.com/#
