@@ -1,5 +1,5 @@
 #ADFS AdBlock clash
-#Last Modified: 2026-12-13 07:42:31
+#Last Modified: 2026-12-13 19:50:52
 #Homepage: https://github.com/fordes123/ad-filters-subscriber/
 payload:
   - "+.1500020991.vodplayer.wxamedia.com"
