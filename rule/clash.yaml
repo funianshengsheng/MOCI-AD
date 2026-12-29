@@ -1,5 +1,5 @@
 #ADFS AdBlock clash
-#Last Modified: 2026-12-29 02:35:54
+#Last Modified: 2026-12-29 14:00:35
 #Homepage: https://github.com/fordes123/ad-filters-subscriber/
 payload:
   - "+.1500020991.vodplayer.wxamedia.com"
@@ -203,6 +203,7 @@ payload:
   - "+.analysis.yozocloud.cn"
   - "+.analytics-api.samsunghealthcn.com"
   - "+.analytics.adjust.cn"
+  - "+.analytics.map.qq.com"
   - "+.analytics.oceanengine.com"
   - "+.analytics.pinterest.com"
   - "+.analytics.pointdrive.linkedin.com"
@@ -273,6 +274,7 @@ payload:
   - "+.bdapi-in-ads.realmemobile.com"
   - "+.bdapi.ads.oppomobile.com"
   - "+.bdcdncnc.inter.71edge.com"
+  - "+.bdlog.tanx.com"
   - "+.beacon-api.aliyuncs.com"
   - "+.beacon.qq.com"
   - "+.beaconcdn.qq.com"
@@ -395,6 +397,7 @@ payload:
   - "+.events.reddit.com"
   - "+.events.redditmedia.com"
   - "+.eventv1.leidong.rayenergytech.com"
+  - "+.ex.m.jd.com"
   - "+.fancyapi.com"
   - "+.fclog.baidu.com"
   - "+.feed-image.baidu.com"
@@ -786,6 +789,7 @@ payload:
   - "+.sf16-static.i18n-pglstatp.com"
   - "+.sf3-fe-tos.pglstatp-toutiao.com"
   - "+.sf6-fe-tos.pglstatp-toutiao.com"
+  - "+.sh.jd.com"
   - "+.shihuo-new.log.shihuocdn.cn"
   - "+.shihuo.log.shihuocdn.cn"
   - "+.shouji.sogou.com"

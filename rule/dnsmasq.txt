@@ -1,5 +1,5 @@
 # ADFS AdBlock dnsmasq
-# Last Modified: 2026-12-29 02:35:54
+# Last Modified: 2026-12-29 14:00:35
 # Homepage: https://github.com/fordes123/ad-filters-subscriber/
 address=/1500020991.vodplayer.wxamedia.com/
 address=/1500022744.vodplayer.wxamedia.com/
@@ -202,6 +202,7 @@ address=/analysis.chatglm.cn/
 address=/analysis.yozocloud.cn/
 address=/analytics-api.samsunghealthcn.com/
 address=/analytics.adjust.cn/
+address=/analytics.map.qq.com/
 address=/analytics.oceanengine.com/
 address=/analytics.pinterest.com/
 address=/analytics.pointdrive.linkedin.com/
@@ -272,6 +273,7 @@ address=/bdapi-ads.realmemobile.com/
 address=/bdapi-in-ads.realmemobile.com/
 address=/bdapi.ads.oppomobile.com/
 address=/bdcdncnc.inter.71edge.com/
+address=/bdlog.tanx.com/
 address=/beacon-api.aliyuncs.com/
 address=/beacon.qq.com/
 address=/beaconcdn.qq.com/
@@ -394,6 +396,7 @@ address=/events-drcn.op.dbankcloud.cn/
 address=/events.reddit.com/
 address=/events.redditmedia.com/
 address=/eventv1.leidong.rayenergytech.com/
+address=/ex.m.jd.com/
 address=/fancyapi.com/
 address=/fclog.baidu.com/
 address=/feed-image.baidu.com/
@@ -785,6 +788,7 @@ address=/service.vmos.cn/
 address=/sf16-static.i18n-pglstatp.com/
 address=/sf3-fe-tos.pglstatp-toutiao.com/
 address=/sf6-fe-tos.pglstatp-toutiao.com/
+address=/sh.jd.com/
 address=/shihuo-new.log.shihuocdn.cn/
 address=/shihuo.log.shihuocdn.cn/
 address=/shouji.sogou.com/

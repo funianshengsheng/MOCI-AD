@@ -1,5 +1,5 @@
 # ADFS AdBlock hosts
-# Last Modified: 2026-12-29 02:35:54
+# Last Modified: 2026-12-29 14:00:35
 # Homepage: https://github.com/fordes123/ad-filters-subscriber/
 0.0.0.0	1500020991.vodplayer.wxamedia.com
 0.0.0.0	1500022744.vodplayer.wxamedia.com
@@ -202,6 +202,7 @@
 0.0.0.0	analysis.yozocloud.cn
 0.0.0.0	analytics-api.samsunghealthcn.com
 0.0.0.0	analytics.adjust.cn
+0.0.0.0	analytics.map.qq.com
 0.0.0.0	analytics.oceanengine.com
 0.0.0.0	analytics.pinterest.com
 0.0.0.0	analytics.pointdrive.linkedin.com
@@ -272,6 +273,7 @@
 0.0.0.0	bdapi-in-ads.realmemobile.com
 0.0.0.0	bdapi.ads.oppomobile.com
 0.0.0.0	bdcdncnc.inter.71edge.com
+0.0.0.0	bdlog.tanx.com
 0.0.0.0	beacon-api.aliyuncs.com
 0.0.0.0	beacon.qq.com
 0.0.0.0	beaconcdn.qq.com
@@ -394,6 +396,7 @@
 0.0.0.0	events.reddit.com
 0.0.0.0	events.redditmedia.com
 0.0.0.0	eventv1.leidong.rayenergytech.com
+0.0.0.0	ex.m.jd.com
 0.0.0.0	fancyapi.com
 0.0.0.0	fclog.baidu.com
 0.0.0.0	feed-image.baidu.com
@@ -785,6 +788,7 @@
 0.0.0.0	sf16-static.i18n-pglstatp.com
 0.0.0.0	sf3-fe-tos.pglstatp-toutiao.com
 0.0.0.0	sf6-fe-tos.pglstatp-toutiao.com
+0.0.0.0	sh.jd.com
 0.0.0.0	shihuo-new.log.shihuocdn.cn
 0.0.0.0	shihuo.log.shihuocdn.cn
 0.0.0.0	shouji.sogou.com
