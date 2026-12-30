@@ -1,5 +1,5 @@
 # ADFS AdBlock hosts
-# Last Modified: 2026-12-30 13:04:37
+# Last Modified: 2026-12-30 23:46:57
 # Homepage: https://github.com/fordes123/ad-filters-subscriber/
 0.0.0.0	1500020991.vodplayer.wxamedia.com
 0.0.0.0	1500022744.vodplayer.wxamedia.com
@@ -285,6 +285,7 @@
 0.0.0.0	bid.shanghailingye.cn
 0.0.0.0	bj-td-menta-01-callback.advlion.com
 0.0.0.0	bj.ad.track.66mobi.com
+0.0.0.0	bjuser.jpush.cn
 0.0.0.0	books-analytics-events.apple.com
 0.0.0.0	boost-cmp.hismarttv.com
 0.0.0.0	bootpreload.uve.weibo.com
@@ -320,6 +321,8 @@
 0.0.0.0	cdn.iads.unitychina.cn
 0.0.0.0	cdn.liftoff-creatives.io
 0.0.0.0	cdn.ynuf.aliapp.org
+0.0.0.0	ce3e75d5-ipv6.jpush.cn
+0.0.0.0	ce3e75d5.jpush.cn
 0.0.0.0	cfg.imtt.qq.com
 0.0.0.0	chat1.jd.com
 0.0.0.0	cheka.biz.weibo.com
@@ -346,6 +349,7 @@
 0.0.0.0	conf.hpplay.cn
 0.0.0.0	config.chsmarttv.com
 0.0.0.0	config.inmobi.com
+0.0.0.0	config.jpush.cn
 0.0.0.0	config.unityads.unity3d.com
 0.0.0.0	cpc-service-square.aiclk.com
 0.0.0.0	cpro.baidustatic.com
@@ -476,6 +480,7 @@
 0.0.0.0	ifs.tanx.com
 0.0.0.0	ii.gdt.qq.com
 0.0.0.0	im-x.jd.com
+0.0.0.0	im64.jpush.cn
 0.0.0.0	image-ad.sm.cn
 0.0.0.0	image.hpplay.cn
 0.0.0.0	images.outbrainimg.com
@@ -499,9 +504,7 @@
 0.0.0.0	ixav-cse.avlyun.com
 0.0.0.0	iyfbodn.com
 0.0.0.0	janapi.jd.com
-0.0.0.0	jiguang.cn
 0.0.0.0	jp.ad.gameley.com
-0.0.0.0	jpush.cn
 0.0.0.0	jpush.html5.qq.com
 0.0.0.0	jpush.io
 0.0.0.0	jswebcollects.kugou.com
@@ -730,6 +733,7 @@
 0.0.0.0	rtb.adxsenmeng.com
 0.0.0.0	rtb.voiceads.cn
 0.0.0.0	s.amazon-adsystem.com
+0.0.0.0	s.jpush.cn
 0.0.0.0	s1.cdn-sg.advlion.com
 0.0.0.0	s8t.teads.tv
 0.0.0.0	saad.ms.zhangyue.net
@@ -793,6 +797,7 @@
 0.0.0.0	shihuo.log.shihuocdn.cn
 0.0.0.0	shouji.sogou.com
 0.0.0.0	sigmob.com
+0.0.0.0	sis-ipv6.jpush.cn
 0.0.0.0	skdisplay.jd.com
 0.0.0.0	sl.hpplay.cn
 0.0.0.0	slb-p2p.vcloud.ks-live.com
@@ -803,6 +808,8 @@
 0.0.0.0	sngmta.qq.com
 0.0.0.0	snowflake.qq.com
 0.0.0.0	ssapi.anythinktech.com
+0.0.0.0	ssp-sdk-api.jiguang.cn
+0.0.0.0	ssp-sdk-status.jiguang.cn
 0.0.0.0	ssp.cloooud.com
 0.0.0.0	staging-notify.sec.miui.com
 0.0.0.0	stat.dongqiudi.com
@@ -812,6 +819,8 @@
 0.0.0.0	static.fancyapi.com
 0.0.0.0	statichf.shihuocdn.cn
 0.0.0.0	statics.woozooo.com
+0.0.0.0	stats-ipv6.jpush.cn
+0.0.0.0	stats.jpush.cn
 0.0.0.0	stats.wp.com
 0.0.0.0	statsigapi.net
 0.0.0.0	stg-data.ads.heytapmobi.com
@@ -889,6 +898,7 @@
 0.0.0.0	tracking-adnet.vivo.com.cn
 0.0.0.0	tracking.miui.com
 0.0.0.0	tracking.rus.miui.com
+0.0.0.0	tsis.jpush.cn
 0.0.0.0	tstatic.66mobi.com
 0.0.0.0	tuiguang.meitu.com
 0.0.0.0	tvapp.hpplay.cn
@@ -923,6 +933,7 @@
 0.0.0.0	upgrade-update.hismarttv.com
 0.0.0.0	uranus.jd.com
 0.0.0.0	us.l.qq.com
+0.0.0.0	user.jpush.cn
 0.0.0.0	usr-api.aiclk.com
 0.0.0.0	utoken.umeng.com
 0.0.0.0	v.110route.cn
